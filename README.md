@@ -9,7 +9,6 @@ Construo produtos e soluções com **Inteligência Artificial**: de agentes corp
 - 💼 **Prática**: desenvolvimento em IA no Centro de Excelência, com POCs, agentes (Copilot Studio, RAG) e governança de IA
 - 🎓 **Inatel**: Engenharia de Software
 - 🌟 **Google**: Embaixador Estudantil 2026
-- 📍 Presença garantida no HackTown
 
 🌐 **Portfólio:** [github.com/joaopedrochiachio/portfolio-jp](https://github.com/joaopedrochiachio/portfolio-jp)
 
